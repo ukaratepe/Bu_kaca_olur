@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+*.csv
+!cleaned_car_data.csv
+!preprocessed_car_data.csv
